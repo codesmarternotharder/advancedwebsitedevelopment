@@ -21,9 +21,13 @@ Folder Structure
 \----------------------------------
 advwebdev/
 ├── public/          ← your domain points here
+
 │   ├── index.php
+
 │   ├── assets/
+
 │   │   ├── css/
+
 │   │   ├── images/
 │   │   └── js/
 └── includes/        ← never accessible to users
